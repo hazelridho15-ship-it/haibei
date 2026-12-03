@@ -1,0 +1,6 @@
+{
+  "name": "Haibei Mandarin",
+  "description": "Asisten AI Bahasa Mandarin Bisnis untuk Profesional & Pemula dengan modul terstruktur, simulasi roleplay AI, penerjemah chat kerja, dan smart flashcard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

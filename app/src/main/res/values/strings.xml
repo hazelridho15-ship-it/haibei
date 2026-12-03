@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Haibei Mandarin</string>
+    <string name="app_tagline">Asisten AI Bahasa Mandarin Bisnis untuk Profesional &amp; Pemula</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_modules">Modul AI</string>
+    <string name="nav_roleplay">Roleplay</string>
+    <string name="nav_work_chat">Chat Kerja</string>
+    <string name="nav_flashcards">Flashcard</string>
+    <string name="cd_haibei_logo">Logo Haibei Mandarin</string>
+    <string name="cd_play_audio">Putar pelafalan Mandarin</string>
+    <string name="cd_save_flashcard">Simpan ke Flashcard</string>
+    <string name="cd_copy_text">Salin teks Mandarin</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_send">Kirim pesan</string>
+    <string name="cd_refresh_ai">Buat frasa baru dengan AI</string>
+    <string name="cd_hero_banner">Ilustrasi banner Haibei Mandarin</string>
+    <string name="cd_onboarding_art">Ilustrasi selamat datang Haibei Mandarin</string>
+</resources>
